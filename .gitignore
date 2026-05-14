@@ -1,0 +1,7 @@
+phishguard.csv
+phishing_rf_model.pkl
+url_vectorizer.pkl
+__pycache__
+phishing_rf_model.pkl
+url_vectorizer.pkl
+check.py
